@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.log
+*.pem
+*.p8
+*.pub
+secrets.toml
+.aws/
+.snowflake/
+export/
+final_csv/

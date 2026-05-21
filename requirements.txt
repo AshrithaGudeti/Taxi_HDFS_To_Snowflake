@@ -1,0 +1,8 @@
+pyspark
+cryptography
+pyarrow
+pandas
+streamlit
+snowflake-snowpark-python
+plotly
+python-dotenv
